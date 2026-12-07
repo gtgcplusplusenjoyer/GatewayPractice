@@ -1,0 +1,6 @@
+@AgeService_HostAddress = http://localhost:5211
+
+GET {{AgeService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

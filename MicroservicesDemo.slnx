@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AgeService/AgeService.csproj" />
+  <Project Path="Gateway/Gateway.csproj" />
+  <Project Path="NameService/NameService.csproj" />
+  <Project Path="SharedLibrary/SharedLibrary.csproj" Id="ee52fd27-5905-4d64-9ec5-eefec69750fb" />
+</Solution>
